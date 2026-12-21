@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadran — 4 directions de design</title>
+<meta name="description" content="Planche de choix : quatre directions de design pour Cadran, logiciel pour cabinets d'expertise comptable.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;background:#111;color:#111;overflow-x:clip}
+a{color:inherit}
+.tag{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px max(4vw,16px);background:#111;color:#fff;font-size:13px}
+.tag b{font-weight:600}
+.tag a{color:#9fe870;text-decoration:none;margin-left:auto;white-space:nowrap}
+@media(max-width:600px){.tag{flex-wrap:nowrap;font-size:12px}.tag>span,.tag b+*:not(a){display:none}}
+.intro{padding:56px max(5vw,16px) 40px;color:#fff;max-width:1100px}
+.intro h1{font:700 clamp(36px,6vw,64px)/1 "Inter Tight";letter-spacing:-.03em;margin:0}
+.intro p{color:#aaa;max-width:640px;margin:16px 0 0}
+.intro ol{display:flex;gap:10px;flex-wrap:wrap;padding:0;margin:24px 0 0;list-style:none}
+.intro ol a{display:block;padding:10px 16px;border:1px solid #333;border-radius:999px;text-decoration:none;font-size:14px}
+.intro ol a:hover{background:#222}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.nav{display:flex;align-items:center;gap:24px;height:72px}
+.nav .links{display:flex;gap:22px;margin-left:auto;font-size:14px}
+@media(max-width:760px){.nav .links{display:none}}
+
+/* ===== A · GRAND LIVRE (Modern Treasury) ===== */
+#a{background:#fff;color:#111;font-family:Inter,sans-serif;position:relative;overflow:hidden}
+#a .paper{background-color:#fff;background-image:linear-gradient(rgba(17,17,17,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(17,17,17,.055) 1px,transparent 1px);background-size:28px 28px}
+#a .nav{border-bottom:1px solid #e5e5e5;background:#fff}
+#a .logo{display:flex;align-items:center;gap:8px;font:600 15px "Inter Tight";letter-spacing:.06em;text-transform:uppercase;color:#1d5c3a}
+#a .logo i{width:18px;height:18px;background:#1d5c3a;display:inline-block;clip-path:polygon(0 0,30% 0,30% 100%,0 100%,0 0,35% 0,65% 0,65% 100%,35% 100%,35% 0,70% 0,100% 0,100% 100%,70% 100%)}
+#a .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid #111}
+#a .btn.k{background:#111;color:#fff}
+#a .hero{text-align:center;padding:80px 0 20px}
+#a h2{font:400 clamp(44px,7vw,84px)/.98 "Inter Tight";letter-spacing:-.035em;margin:0}
+#a .sub{max-width:600px;margin:22px auto 0;color:#555;font-size:18px}
+#a .ctas{display:flex;gap:10px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+#a svg.flow{display:block;width:100%;max-width:1100px;margin:40px auto 0;height:auto;overflow:visible}
+#a .flow text{font:500 11px "IBM Plex Mono";letter-spacing:.08em;fill:#1d5c3a}
+#a .flow .n rect{fill:#e9f3ec;stroke:#1d5c3a;stroke-width:1}
+#a .flow .n.o rect{fill:#f4eee8;stroke:#8a5a3c}
+#a .flow .n.o text{fill:#8a5a3c}
+#a .flow path{fill:none;stroke:#1d5c3a;stroke-width:1;opacity:.6}
+#a .ledger{margin:56px auto 0;max-width:900px;background:#fff;border:1px solid #111;font-family:"IBM Plex Mono";font-size:13px}
+#a .ledger .h,#a .ledger .r{display:grid;grid-template-columns:90px 110px 1fr 120px 120px;border-bottom:1px solid #e3e3e3}
+#a .ledger .h{background:#111;color:#fff;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+#a .ledger span{padding:10px 12px;border-right:1px solid #e3e3e3}
+#a .ledger span:last-child{border-right:0}
+#a .ledger .num{text-align:right}
+#a .ledger .tot{font-weight:500;background:#e9f3ec;color:#1d5c3a}
+@media(max-width:700px){#a .ledger .h,#a .ledger .r{grid-template-columns:62px 1fr 92px 92px}#a .ledger .c2{display:none}#a .ledger{font-size:11.5px}}
+#a .band{background:#1d5c3a;color:#e9f3ec;margin-top:72px;padding:48px 0}
+#a .band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+#a .band b{display:block;font:400 44px/1 "Inter Tight";letter-spacing:-.03em;color:#fff}
+#a .band span{font:500 11px "IBM Plex Mono";letter-spacing:.1em;text-transform:uppercase;color:#bcd6c5}
+@media(max-width:700px){#a .band .wrap{grid-template-columns:1fr 1fr}}
+
+/* ===== B · RELIEF (Increase) ===== */
+#b{background:#fff;color:#0f172a;font-family:"Inter Tight",sans-serif;overflow:hidden}
+#b .nav{border-bottom:1px solid #eef0f3}
+#b .logo{font:800 18px "Inter Tight";letter-spacing:.02em}
+#b .logo i{display:inline-block;width:4px;height:14px;background:#0f172a;margin-right:2px;vertical-align:-1px}
+#b .grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:24px;min-height:620px;padding:40px 0 60px}
+#b .pill{display:inline-flex;gap:8px;align-items:center;background:#d9f99d;color:#1a2e05;font-weight:600;font-size:13px;padding:6px 12px;border-radius:6px}
+#b h2{font:600 clamp(38px,5vw,60px)/1.08 "Inter Tight";letter-spacing:-.025em;margin:22px 0 0}
+#b h2 span{color:#64748b}
+#b .ctas{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+#b .btn{padding:12px 18px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid #d6dae1}
+#b .btn.k{background:linear-gradient(90deg,#34d399,#2dd4bf);border-color:transparent;color:#052e2b}
+#b .stage{position:relative;height:560px}
+#b svg.bars{position:absolute;right:-12%;bottom:-40px;width:125%;height:auto}
+#b .float{position:absolute;left:4%;top:18%;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px 18px;box-shadow:0 20px 40px -20px rgba(15,23,42,.3);width:250px}
+#b .float small{display:block;color:#64748b;font-size:12px}
+#b .float b{display:block;font:700 28px "Inter Tight";letter-spacing:-.02em}
+#b .float .ok{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#047857;background:#d1fae5;padding:3px 8px;border-radius:5px}
+#b .float.f2{left:auto;right:6%;top:58%;width:210px}
+#b .logos{border-top:1px solid #eef0f3;padding:26px 0;display:flex;gap:40px;justify-content:space-between;flex-wrap:wrap;color:#94a3b8;font-weight:700;font-size:15px}
+@media(max-width:860px){#b .grid{grid-template-columns:1fr;min-height:0}#b .stage{height:420px}#b svg.bars{right:-30%;width:150%}}
+
+/* ===== C · MAJUSCULES (Wise) ===== */
+#c{background:#fff;color:#163300;font-family:Inter,sans-serif;overflow:hidden}
+#c .logo{font:400 26px Anton;letter-spacing:.01em}
+#c .nav .links a{text-decoration:none;font-weight:600}
+#c .nav .lime{background:#9fe870;color:#163300;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}
+#c .hero{text-align:center;padding:56px 0 70px}
+#c .stars{font-size:13px;color:#454745}
+#c h2{font:400 clamp(52px,10vw,132px)/1 Anton;text-transform:uppercase;letter-spacing:-.005em;margin:18px auto 0;max-width:1100px;color:#0e0f0c}
+#c .sub{max-width:520px;margin:22px auto 0;font-size:18px;color:#454745}
+#c .ctas{display:flex;gap:22px;justify-content:center;align-items:center;margin-top:28px;flex-wrap:wrap}
+#c .btn{background:#9fe870;color:#163300;font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none}
+#c .ul{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+#c .band{background:#9fe870;padding:72px 0}
+#c .band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+#c .band h3{font:400 clamp(44px,6vw,80px)/1.02 Anton;text-transform:uppercase;margin:0;color:#163300}
+#c .band p{font-size:18px;max-width:440px}
+#c .calc{background:#fff;border-radius:28px;padding:28px}
+#c .calc label{display:block;font-size:14px;color:#454745;margin-bottom:6px}
+#c .row{display:flex;align-items:center;border:1px solid #c9cbc6;border-radius:12px;padding:6px 6px 6px 16px;margin-bottom:16px}
+#c .row input{flex:1;border:0;outline:0;font:600 26px Inter;color:#0e0f0c;width:100%;background:transparent}
+#c .row span{background:#e8ebe6;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;white-space:nowrap}
+#c .res{background:#163300;color:#9fe870;border-radius:16px;padding:18px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+#c .res b{font:400 48px/1 Anton;color:#9fe870}
+#c .res small{color:#cdeebd}
+#c .forest{background:#163300;color:#fff;padding:56px 0}
+#c .forest .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+#c .forest b{display:block;font:400 34px/1 Anton;text-transform:uppercase;color:#9fe870;margin-bottom:8px}
+#c .forest p{margin:0;color:#cfd8c9;font-size:15px}
+@media(max-width:760px){#c .band .wrap,#c .forest .wrap{grid-template-columns:1fr}}
+
+/* ===== D · TABLEUR (Composer) ===== */
+#d{background:#ebebeb;color:#000;font-family:"Inter Tight",sans-serif;position:relative;overflow:hidden}
+#d .bar{background:#111;color:#fff;text-align:center;font-size:13px;padding:8px 16px}
+#d .bar em{font-style:normal;color:#ffb800}
+#d .nav{position:relative;z-index:3}
+#d .logo{font:700 22px "Inter Tight";letter-spacing:-.03em;display:flex;align-items:center;gap:6px}
+#d .logo i{display:grid;grid-template-columns:repeat(2,7px);gap:2px}
+#d .logo i::before,#d .logo i::after{content:"";width:7px;height:7px;background:#000}
+#d .nav .links a{text-decoration:none}
+#d .nav .so{background:#000;color:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;text-decoration:none}
+#d .hero{position:relative;min-height:640px;padding:70px 0 60px}
+#d .cell{position:absolute;z-index:1}
+#d .dots{background-image:radial-gradient(rgba(0,0,0,.25) 1.2px,transparent 1.4px);background-size:12px 12px}
+#d .htxt{position:relative;z-index:2}
+#d .meet{font:700 clamp(40px,5vw,64px)/1 "Inter Tight";letter-spacing:-.04em}
+#d h2{font:700 clamp(84px,17vw,230px)/.82 "Inter Tight";letter-spacing:-.065em;margin:4px 0 0}
+#d .sub{font:400 clamp(22px,2.6vw,32px)/1.15 "Inter Tight";letter-spacing:-.02em;margin:26px 0 0;max-width:620px}
+#d .go{display:inline-flex;align-items:center;gap:18px;margin-top:34px;background:#000;color:#fff;border-radius:999px;padding:18px 34px;font:500 clamp(22px,2.4vw,32px) "Inter Tight";letter-spacing:-.03em;text-decoration:none}
+#d .stats{background:#fff;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:34px 0}
+#d .stats div{border-left:1px dashed #bbb}
+#d .stats div:first-child{border:0}
+#d .stats b{display:block;font:700 clamp(30px,4vw,44px)/1 "Inter Tight";letter-spacing:-.04em}
+#d .stats span{font-size:clamp(14px,1.6vw,20px);color:#555;letter-spacing:-.02em}
+#d .sheet{background:#fff;border-top:1px solid #ddd;padding:40px 0 56px}
+#d table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+#d .tw{overflow-x:auto}
+#d th,#d td{border:1px solid #d4d4d4;padding:9px 12px;text-align:left;white-space:nowrap}
+#d th{background:#f3f3f3;font-weight:600;color:#444;font-size:12px}
+#d td.n{text-align:right;font-variant-numeric:tabular-nums}
+#d .hl-g{background:#1db86a;color:#fff;font-weight:600}
+#d .hl-p{background:#ffc2f1}
+#d .hl-b{background:#9fe6ff}
+@media(max-width:760px){#d .hero{min-height:560px}#d .hide-s{display:none}}
+
+.choose{background:#111;color:#fff;padding:20px max(5vw,16px);display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:15px}
+.choose b{font:700 22px "Inter Tight";letter-spacing:-.02em}
+.choose span{color:#999}
+footer{color:#888;padding:40px max(5vw,16px) 60px;font-size:13px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="intro">
+  <h1>Cadran : 4 directions de design</h1>
+  <p>Chacune part d'un style Refero du secteur finance et est appliquée à Cadran (site et logiciel). Aucune n'utilise le fond noir, le serif fin et les étiquettes en machine à écrire de la première version. Faites défiler, puis dites-moi la lettre.</p>
+  <ol><li><a href="#a">A · Grand livre</a></li><li><a href="#b">B · Relief</a></li><li><a href="#c">C · Majuscules</a></li><li><a href="#d">D · Tableur</a></li></ol>
+</header>
+
+<!-- ================= A ================= -->
+<div class="tag" id="ta"><b>A · Grand livre</b><span> sobre, technique, papier millimétré, vert forêt </span><a href="https://styles.refero.design/style/2e9b3dcb-f937-488d-891c-351c7366188f">Refero : Modern Treasury ↗</a></div>
+<section id="a">
+  <div class="nav wrap"><span class="logo"><i></i>Cadran</span><div class="links"><span>Logiciel</span><span>Cabinets</span><span>Réforme 2026</span><span>Tarifs</span></div><a class="btn" href="#a">Connexion</a><a class="btn k" href="#a">Démo →</a></div>
+  <div class="paper">
+    <div class="wrap hero">
+      <h2>Le grand livre<br>qui se tient tout seul</h2>
+      <p class="sub">Relevés, factures et portail client entrent d'un côté. Écritures, TVA, DSN et liasse sortent de l'autre. Cadran trace chaque mouvement entre les deux.</p>
+      <div class="ctas"><a class="btn k" href="#a">Demander une démo →</a><a class="btn" href="#a">Voir le logiciel →</a></div>
+      <svg class="flow" viewBox="0 0 1100 330" role="img" aria-label="Schéma des flux : sources vers Cadran vers déclarations">
+        <g id="paths">
+          <path id="p1" d="M170 60 H420 V150 H520"/><path id="p2" d="M170 165 H520"/><path id="p3" d="M170 270 H420 V180 H520"/>
+          <path id="p4" d="M580 150 H680 V40 H860"/><path id="p5" d="M580 160 H680 V125 H860"/><path id="p6" d="M580 170 H680 V210 H860"/><path id="p7" d="M580 180 H680 V295 H860"/>
+        </g>
+        <g fill="#1d5c3a">
+          <circle r="3.5"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <circle r="3.5"><animateMotion dur="2.6s" begin=".6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+          <circle r="3.5"><animateMotion dur="3.6s" begin="1.1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+          <circle r="3.5" fill="#8a5a3c"><animateMotion dur="3s" begin=".3s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+          <circle r="3.5" fill="#8a5a3c"><animateMotion dur="2.4s" begin="1.4s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+          <circle r="3.5" fill="#8a5a3c"><animateMotion dur="2.8s" begin=".9s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
+          <circle r="3.5" fill="#8a5a3c"><animateMotion dur="3.4s" begin="2s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+        </g>
+        <g class="n"><rect x="10" y="44" width="160" height="32" rx="3"/><text x="90" y="64" text-anchor="middle">RELEVÉS BANCAIRES</text></g>
+        <g class="n"><rect x="30" y="149" width="140" height="32" rx="3"/><text x="100" y="169" text-anchor="middle">FACTURES · OCR</text></g>
+        <g class="n"><rect x="30" y="254" width="140" height="32" rx="3"/><text x="100" y="274" text-anchor="middle">PORTAIL CLIENT</text></g>
+        <rect x="520" y="135" width="60" height="60" fill="#111"/><text x="550" y="172" text-anchor="middle" style="fill:#fff;font:600 22px 'Inter Tight';letter-spacing:0">C</text>
+        <g class="n o"><rect x="860" y="24" width="140" height="32" rx="3"/><text x="930" y="44" text-anchor="middle">ÉCRITURES</text></g>
+        <g class="n o"><rect x="860" y="109" width="140" height="32" rx="3"/><text x="930" y="129" text-anchor="middle">TVA CA3</text></g>
+        <g class="n o"><rect x="860" y="194" width="140" height="32" rx="3"/><text x="930" y="214" text-anchor="middle">DSN</text></g>
+        <g class="n o"><rect x="860" y="279" width="140" height="32" rx="3"/><text x="930" y="299" text-anchor="middle">LIASSE 2065</text></g>
+      </svg>
+      <div class="ledger" role="table" aria-label="Extrait de journal">
+        <div class="h"><span>Date</span><span class="c2">Compte</span><span>Libellé</span><span class="num">Débit</span><span class="num">Crédit</span></div>
+        <div class="r"><span>17/12</span><span class="c2">601100</span><span>Moulins de Garonne</span><span class="num">1 840,00</span><span class="num"></span></div>
+        <div class="r"><span>17/12</span><span class="c2">445660</span><span>TVA déductible 5,5 %</span><span class="num">101,20</span><span class="num"></span></div>
+        <div class="r"><span>17/12</span><span class="c2">401MOUL</span><span>Moulins de Garonne</span><span class="num"></span><span class="num">1 941,20</span></div>
+        <div class="r tot"><span>—</span><span class="c2">—</span><span>Équilibré · pièce lue en 1,4 s</span><span class="num">1 941,20</span><span class="num">1 941,20</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="band"><div class="wrap"><div><b>13</b><span>modules reliés</span></div><div><b>0</b><span>ressaisie</span></div><div><b>1 284</b><span>opérations / nuit</span></div><div><b>1</b><span>abonnement</span></div></div></div>
+</section>
+
+<!-- ================= B ================= -->
+<div class="tag" id="tb"><b>B · Relief</b><span> lumineux, volumes 3D en barres de graphique, vert-turquoise </span><a href="https://styles.refero.design/style/1ad4f49f-275a-4268-8ed1-677dc3c6e475">Refero : Increase ↗</a></div>
+<section id="b">
+  <div class="nav wrap"><span class="logo"><i></i><i></i>CADRAN</span><div class="links"><span>Logiciel</span><span>Modules</span><span>Tarifs</span><span>Cabinets</span><span>Réforme</span></div><a class="btn" href="#b" style="padding:8px 14px;border:0">Connexion</a><a class="btn" href="#b" style="padding:8px 14px;background:#0f172a;color:#fff;border-color:#0f172a">Essayer</a></div>
+  <div class="wrap grid">
+    <div>
+      <span class="pill">Prêt pour la facture électronique 2026 ↗</span>
+      <h2>Le logiciel des cabinets qui avancent. <span>Pièces, banque, TVA et échéances réunies dans un seul outil.</span></h2>
+      <div class="ctas"><a class="btn k" href="#b">Demander une démo</a><a class="btn" href="#b">Voir le logiciel</a></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <svg class="bars" viewBox="0 0 760 620">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a3e635"/><stop offset="1" stop-color="#4ade80"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+          <linearGradient id="g4" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+          <linearGradient id="g5" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+        </defs>
+        <g id="bb"></g>
+      </svg>
+      <div class="float"><small>TVA CA3 · novembre · Garage Mistral Auto</small><b>6 243,44 €</b><span class="ok">Contrôles OK · prête à envoyer</span></div>
+      <div class="float f2"><small>Rapprochement bancaire</small><b>96 %</b><small>1 284 opérations cette nuit</small></div>
+    </div>
+  </div>
+  <div class="wrap logos" aria-label="Modules"><span>Pièces &amp; OCR</span><span>Banque</span><span>TVA</span><span>Paie &amp; DSN</span><span>Portail client</span><span>LCB-FT</span></div>
+</section>
+
+<!-- ================= C ================= -->
+<div class="tag" id="tc"><b>C · Majuscules</b><span> affiche, typographie géante, vert lime et forêt, simulateur </span><a href="https://styles.refero.design/style/367c0c6e-73a7-441c-a8ff-91d139ac60dc">Refero : Wise ↗</a></div>
+<section id="c">
+  <div class="nav wrap"><span class="logo">CADRAN</span><div class="links"><a href="#c">Cabinets</a><a href="#c">Logiciel</a><a href="#c">Tarifs</a></div><a class="lime" href="#c">Essai gratuit</a></div>
+  <div class="wrap hero">
+    <div class="stars">Conçu avec des experts-comptables · Hébergé en France</div>
+    <h2>La compta de vos clients, bouclée avant le café</h2>
+    <p class="sub">Pièces lues, banque rapprochée, TVA préparée. Votre équipe passe du temps sur le conseil, pas sur la saisie.</p>
+    <div class="ctas"><a class="btn" href="#c">Demander une démo</a><a class="ul" href="#c">Voir les 13 modules</a></div>
+  </div>
+  <div class="band"><div class="wrap">
+    <div><h3>Combien d'heures récupérez-vous&nbsp;?</h3><p>Indiquez la taille de votre portefeuille. Estimation indicative : 25 minutes de saisie et de rapprochement évitées par dossier et par mois.</p></div>
+    <div class="calc">
+      <label for="nd">Nombre de dossiers</label>
+      <div class="row"><input id="nd" type="number" inputmode="numeric" min="1" max="5000" value="180"><span>dossiers</span></div>
+      <label for="nc">Collaborateurs</label>
+      <div class="row"><input id="nc" type="number" inputmode="numeric" min="1" max="200" value="4"><span>personnes</span></div>
+      <div class="res"><div><small>Temps récupéré par mois</small><br><b id="hh">75 h</b></div><small id="hp">soit 19 h par collaborateur</small></div>
+    </div>
+  </div></div>
+  <div class="forest"><div class="wrap"><div><b>Zéro ressaisie</b><p>Une pièce alimente banque, TVA et révision en même temps.</p></div><div><b>Zéro oubli</b><p>Chaque échéance fiscale et sociale du portefeuille, triée par urgence.</p></div><div><b>Un abonnement</b><p>Une facture, un support, une seule formation pour l'équipe.</p></div></div></div>
+</section>
+
+<!-- ================= D ================= -->
+<div class="tag" id="td"><b>D · Tableur</b><span> audacieux, cases de couleur façon cellules, typographie énorme </span><a href="https://styles.refero.design/style/1e675740-7935-4a49-b4c8-e5aa9fda06dd">Refero : Composer ↗</a></div>
+<section id="d">
+  <div class="bar">Réforme 2026 : <em>vos clients sont-ils prêts ?</em> Faites le point dossier par dossier →</div>
+  <div class="nav wrap"><span class="logo"><i></i>Cadran</span><div class="links"><a href="#d">Logiciel</a><a href="#d">Cabinets</a><a href="#d">Tarifs</a><a href="#d">Connexion</a></div><a class="so" href="#d">Essayer</a></div>
+  <div class="hero">
+    <div class="cell" style="left:0;top:0;width:44px;height:44px;background:#ffc2f1"></div>
+    <div class="cell" style="left:44px;top:44px;width:44px;height:44px;background:#1db86a"></div>
+    <div class="cell dots" style="left:88px;top:44px;width:min(28vw,360px);height:180px;background-color:#1db86a"></div>
+    <div class="cell" style="left:88px;top:224px;width:44px;height:180px;background:#1db86a"></div>
+    <div class="cell" style="left:0;top:330px;width:88px;height:220px;background:#ffc2f1"></div>
+    <div class="cell hide-s" style="right:12%;top:40px;width:3px;height:240px;background:#1db86a"></div>
+    <div class="cell" style="right:0;top:300px;width:min(22vw,260px);height:150px;background:#33ccff"></div>
+    <div class="cell" style="right:min(22vw,260px);top:420px;width:60px;height:60px;background:#ff2d55"></div>
+    <div class="cell hide-s" style="right:6%;top:0;width:120px;height:14px;background:#ffb800"></div>
+    <div class="wrap htxt" style="padding-left:max(10vw,24px)">
+      <div class="meet">Voici</div>
+      <h2>Cadran</h2>
+      <p class="sub">Toute la production du cabinet, rangée en cellules. Pièces, banque, TVA, paie : chaque case se remplit toute seule.</p>
+      <a class="go" href="#d">Commencer <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="stats"><div><b>13</b><span>modules</span></div><div><b>0</b><span>ressaisie</span></div><div><b>96 %</b><span>rapproché la nuit</span></div></div>
+  <div class="sheet"><div class="wrap"><div class="tw"><table>
+    <thead><tr><th></th><th>A · Dossier</th><th>B · Pièces</th><th>C · Banque</th><th>D · TVA nov.</th><th>E · Bilan</th></tr></thead>
+    <tbody>
+      <tr><th>1</th><td>Boulangerie Lumière</td><td class="n hl-p">6 manquantes</td><td class="n">92 %</td><td class="n hl-g">Déposée</td><td class="n">38 %</td></tr>
+      <tr><th>2</th><td>Garage Mistral Auto</td><td class="n">Complet</td><td class="n">100 %</td><td class="n hl-b">J-2</td><td class="n">61 %</td></tr>
+      <tr><th>3</th><td>Le Comptoir d'Oc</td><td class="n hl-p">9 manquantes</td><td class="n">71 %</td><td class="n" style="background:#ff2d55;color:#fff;font-weight:600">En retard</td><td class="n">22 %</td></tr>
+      <tr><th>4</th><td>Pharmacie du Canal</td><td class="n">Complet</td><td class="n">99 %</td><td class="n hl-g">Déposée</td><td class="n">58 %</td></tr>
+    </tbody></table></div></div></div>
+</section>
+
+<div class="choose"><b>Votre choix ?</b><span>Répondez A, B, C ou D (ou un mélange, par exemple « la typo de C avec les volumes de B »). Le site et le logiciel complets seront refaits dans cette direction.</span></div>
+<footer>Planches de démonstration : données fictives. Styles de référence : Refero Styles. Aucun logo, texte ou image des sites d'origine n'est repris.</footer>
+
+<script>
+{
+  // B : barres 3D isométriques
+  const g=document.getElementById('bb'); const H=[150,230,330,420,520]; const W=92, D=56;
+  let s='';
+  H.forEach((h,i)=>{const x=40+i*130, y=600-i*38, grad='url(#g'+(i+1)+')';
+    const front=`${x},${y} ${x+W},${y} ${x+W},${y-h} ${x},${y-h}`;
+    const side=`${x+W},${y} ${x+W+D},${y-D*.6} ${x+W+D},${y-h-D*.6} ${x+W},${y-h}`;
+    const top=`${x},${y-h} ${x+W},${y-h} ${x+W+D},${y-h-D*.6} ${x+D},${y-h-D*.6}`;
+    s+=`<g style="transform-origin:${x}px ${y}px;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) ${i*.12}s both"><polygon points="${side}" fill="${grad}" style="filter:brightness(.78)"/><polygon points="${front}" fill="${grad}"/><polygon points="${top}" fill="${grad}" style="filter:brightness(1.18)"/></g>`;});
+  g.innerHTML=s;
+  const st=document.createElement('style');st.textContent='@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}';document.head.appendChild(st);
+
+  // C : simulateur
+  const nd=document.getElementById('nd'), nc=document.getElementById('nc'), hh=document.getElementById('hh'), hp=document.getElementById('hp');
+  const calc=()=>{const d=Math.max(0,+nd.value||0), c=Math.max(1,+nc.value||1); const h=Math.round(d*25/60); hh.textContent=h.toLocaleString('fr-FR')+' h'; hp.textContent='soit '+Math.round(h/c).toLocaleString('fr-FR')+' h par collaborateur';};
+  nd.oninput=nc.oninput=calc; calc();
+}
+</script>
+</body>
+</html>

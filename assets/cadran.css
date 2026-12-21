@@ -1,0 +1,83 @@
+/* Cadran — style « Relief » (Refero : Increase). Tokens et composants communs. */
+:root{
+  --navy:#1a2b3b; --slate:#314352; --abyss:#0d1726; --graphite:#5a6a79; --steel:#6f7d8a;
+  --fog:#edf0f2; --panel:#f4f6f7; --white:#fff; --silver:#caced2; --mist:#e1e5e9; --pewter:#bdc2c8;
+  --volt:#e4ff33; --mint:#31f2bf; --mint-ink:#0b8f6c; --blue:#02b7f1; --chart:#33bbff;
+  --g1a:#deff34; --g1b:#8cf97c; --g2a:#65f75f; --g2b:#12f0aa; --g3a:#45f4bc; --g3b:#33dfdf; --g4a:#01d3d8; --g4b:#02b7f1;
+  --ok:#0b8f6c; --warn:#b26b00; --bad:#d4334a;
+  --bg:var(--fog); --card:var(--white); --ink:var(--navy); --body:var(--graphite); --muted:var(--steel); --line:var(--mist); --line-2:var(--silver);
+  --btn:var(--navy); --btn-ink:#fff; --hover:#f6f8f9;
+  --sh-card:0 6px 8px rgba(12,25,39,.03),0 18px 22px rgba(12,25,39,.09);
+  --sh-lift:0 6px 8px rgba(12,25,39,.05),0 16px 20px rgba(12,25,39,.06),0 50px 60px rgba(12,25,39,.1);
+  --sh-btn:0 1px 3px rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);
+  --sans:"Inter","Untitled Sans",system-ui,sans-serif;
+  --display:"Inter Tight","Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono","Input Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0d1726; --card:#13202f; --panel:#172636; --ink:#eef2f5; --body:#a3b0bc; --muted:#7a8896; --line:#22324363; --line-2:#2c3d4f;
+  --mist:#1f2f40; --graphite:#93a2b0; --steel:#8291a0; --slate:#c3ced8; --btn:#eef2f5; --btn-ink:#0d1726; --hover:#182839;
+  --ok:#31f2bf; --warn:#ffc35c; --bad:#ff7a8a;
+  --sh-card:0 1px 0 rgba(255,255,255,.03) inset,0 18px 30px rgba(0,0,0,.25); --sh-lift:0 30px 60px rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font:400 16px/1.5 var(--sans);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-family:var(--display);font-weight:600;letter-spacing:-.025em}
+a{color:inherit}
+button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px;border-radius:6px}
+::selection{background:var(--volt);color:var(--navy)}
+
+/* Titres deux tons : phrase marine puis suite grise */
+.two{font-family:var(--display);font-weight:600;letter-spacing:-.025em;color:var(--ink);line-height:1.1}
+.two span,.two em{color:var(--graphite);font-style:normal}
+:root[data-theme="dark"] .two span,:root[data-theme="dark"] .two em{color:#7f90a1}
+.mono{font-family:var(--mono);font-feature-settings:"zero" 1;letter-spacing:-.01em}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.eyebrow{font-size:13px;font-weight:500;color:var(--graphite)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:8px;border:1px solid transparent;font-weight:500;font-size:15px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.btn-primary{background:var(--btn);color:var(--btn-ink);box-shadow:var(--sh-btn)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-primary::after,.btn-ghost.arrow::after{content:"›";font-size:20px;line-height:0;margin-top:-2px;transition:transform .2s ease}
+.btn-primary:hover::after,.btn-ghost.arrow:hover::after{transform:translateX(3px)}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--hover)}
+.btn-soft{background:var(--card);border-color:var(--line-2);color:var(--ink)}
+.btn-soft:hover{background:var(--hover)}
+.btn-sm{min-height:34px;padding:6px 12px;font-size:13px}
+
+/* Signaux */
+.volt{background:var(--volt);color:var(--navy)}
+.tagv{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:var(--navy);font-weight:500;font-size:13px;padding:5px 10px;border-radius:4px;text-decoration:none}
+.badge{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:rgba(49,242,191,.1);flex:none}
+.badge svg{width:22px;height:22px;fill:none;stroke:#13b58b;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.live{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mint)}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* Cartes */
+.card{background:var(--card);border-radius:12px;box-shadow:var(--sh-card);min-width:0}
+.term{background:var(--abyss);color:#c9d4de;border-radius:12px;font-family:var(--mono);font-size:13px;line-height:1.6;box-shadow:var(--sh-lift)}
+.term .k{color:var(--volt)} .term .s{color:var(--mint)} .term .i{color:var(--chart)} .term .w{color:#fff}
+
+/* Blocs 3D (générés par relief.js) */
+.relief{display:block;width:100%;height:auto;overflow:visible}
+.relief .bar{transform-box:view-box;transition:transform 1.1s var(--ease)}
+.relief.grow .bar{animation:rise 1.5s var(--ease) both}
+@keyframes rise{from{transform:scaleY(0)}}
+
+/* Révélation douce */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.relief.grow .bar{animation:none}.live::before{animation:none}*{scroll-behavior:auto!important}}
+
+/* Logo */
+.logo{display:inline-flex;align-items:center;gap:3px;text-decoration:none;color:var(--ink);font:700 19px/1 var(--display);letter-spacing:.01em}
+.logo i{display:inline-block;width:3px;height:14px;background:currentColor;margin-right:1px}
+.logo i+i{margin-right:4px}

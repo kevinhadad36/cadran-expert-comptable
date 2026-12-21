@@ -3,7 +3,12 @@
 Projet Business OS : **P-CADRAN** (SÉRIEUX), agent product_engineering (Youssouf).
 But : démo à présenter par Kevin à un expert-comptable (prospect). Données 100 % fictives.
 
-## Fichiers
+## État au 21/12/2026
+- Kevin a REJETÉ le style Origin Financial (trop « rendu Claude générique ») et l'Artifact : il veut GitHub Pages.
+- En ligne : https://kevinhadad36.github.io/cadran-expert-comptable/ = planche de 4 directions (A Grand livre/Modern Treasury, B Relief/Increase, C Majuscules/Wise, D Tableur/Composer). Kevin doit choisir.
+- La v1 (Origin) est dans `v1-origin/` (non publiée, .gitignore) : réutiliser sa logique `assets/app.js` (données + 13 modules) en refaisant tout le design dans la direction choisie.
+
+## Fichiers (v1, dans v1-origin/)
 - `index.html` : site vitrine du logiciel (hero ciel, modules, scroll « lundi 8 h 02 », réforme 2026, sécurité).
 - `app.html` : le logiciel lui-même (démo interactive, 13 modules, routeur par hash `#/cockpit`…).
 - `assets/cadran.css` : tokens et composants communs (thème sombre par défaut, thème clair via `data-theme="light"`).

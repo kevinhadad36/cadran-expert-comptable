@@ -54,11 +54,11 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 
 /* Signaux */
 .volt{background:var(--volt);color:var(--navy)}
-.tagv{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:var(--navy);font-weight:500;font-size:13px;padding:5px 10px;border-radius:4px;text-decoration:none}
+.tagv{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:var(--navy);font-weight:500;font-size:13px;padding:7px 12px;border-radius:4px;text-decoration:none}
 .badge{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:rgba(49,242,191,.1);flex:none}
 .badge svg{width:22px;height:22px;fill:none;stroke:#13b58b;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .live{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mint)}
-.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);animation:blink 1.6s ease-in-out infinite}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
 @keyframes blink{50%{opacity:.25}}
 
 /* Cartes */
